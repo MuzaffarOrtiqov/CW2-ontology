@@ -1,0 +1,602 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste/"
+     xml:base="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste"/>
+    
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasContaminant -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasContaminant">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    </owl:ObjectProperty>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:ObjectProperty>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#shouldGoToBin -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#shouldGoToBin">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <owl:isFunctional rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:isFunctional>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+    </owl:ObjectProperty>
+    
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasWeight -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasWeight">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#isRecyclableByPolicy -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#isRecyclableByPolicy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#AppleCore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#AppleCore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBinWaste"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBinWaste -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBinWaste">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBinWaste"/>
+                    </owl:Class>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBinWaste"/>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#shouldGoToBin"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrokenMirror -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrokenMirror">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <!-- Broken mirrors are typically non-recyclable 'plate glass' and a safety hazard -->
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBinWaste"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBin">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBinWaste -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBinWaste">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+                    <owl:Class>
+                        <owl:complementOf>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                                <owl:someValuesFrom>
+                                    <owl:Class>
+                                        <owl:unionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum"/>
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#SoftPlastic"/>
+                                        </owl:unionOf>
+                                    </owl:Class>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:complementOf>
+                    </owl:Class>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#shouldGoToBin"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBin"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CleanPizzaBox -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CleanPizzaBox">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CokeCan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CokeCan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#DirtyYogurtPot -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#DirtyYogurtPot">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <!-- Contaminated with food residue, so it is BlackBinWaste -->
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBinWaste"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasContaminant"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#FoodResidue"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#FoodResidue -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#FoodResidue">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GlassBottle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GlassBottle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <!-- Clean glass bottles are GreenBinWaste -->
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBinWaste"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Grease -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Grease">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreasyPizzaBox -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreasyPizzaBox">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasContaminant"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Grease"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBinWaste -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBinWaste">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+                    <owl:Class>
+                        <owl:complementOf>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasContaminant"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+                            </owl:Restriction>
+                        </owl:complementOf>
+                    </owl:Class>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+                                    <!-- ADDED GLASS to the list of recyclable materials -->
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#shouldGoToBin"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#HazardousChemical -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#HazardousChemical">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Liquid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Liquid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Newspaper -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Newspaper">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#SoftPlastic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#SoftPlastic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+    </owl:Class>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#YogurtPot -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#YogurtPot">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#hasMaterial"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#apple_core_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#apple_core_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#AppleCore"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.02</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#coke_can_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#coke_can_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CokeCan"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.015</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#dirty_yogurt_pot_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#dirty_yogurt_pot_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#DirtyYogurtPot"/>
+        <hasContaminant rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#FoodResidue"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.005</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#glass_bottle_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#glass_bottle_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GlassBottle"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#greasy_pizza_box_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#greasy_pizza_box_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreasyPizzaBox"/>
+        <hasContaminant rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Grease"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#newspaper_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#newspaper_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Newspaper"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.05</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#yogurt_pot_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#yogurt_pot_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#YogurtPot"/>
+        <hasMaterial rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+        <shouldGoToBin rdf:resource="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.005</hasWeight>
+        <isRecyclableByPolicy rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isRecyclableByPolicy>
+    </owl:NamedIndividual>
+    
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Aluminum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Cardboard"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Glass"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#OrganicMatter"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Paper"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#RigidPlastic"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#SoftPlastic"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#AppleCore"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrokenMirror"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CleanPizzaBox"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#CokeCan"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#DirtyYogurtPot"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GlassBottle"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreasyPizzaBox"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Newspaper"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#YogurtPot"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BlackBin"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#BrownBin"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#GreenBin"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Contaminant"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Material"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteBin"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#WasteItem"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#FoodResidue"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Grease"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#HazardousChemical"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/adilo/ontologies/2025/10/tower-hamlets-waste#Liquid"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
